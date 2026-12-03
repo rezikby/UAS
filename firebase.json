@@ -1,0 +1,26 @@
+{
+  "firestore": {
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "elektro-uas",
+          "appId": "1:229832917059:android:6f265dc00e111111d714f6",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "elektro-uas",
+          "configurations": {
+            "android": "1:229832917059:android:6f265dc00e111111d714f6",
+            "web": "1:229832917059:web:b4b51bee95a4281ad714f6"
+          }
+        }
+      }
+    }
+  }
+}

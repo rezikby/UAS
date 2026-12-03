@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229832917059",
+    "project_id": "elektro-uas",
+    "storage_bucket": "elektro-uas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229832917059:android:4f56ed21b571388dd714f6",
+        "android_client_info": {
+          "package_name": "com.polman.elektro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbaXJp9V9rjqBzqL4ZqCfuVJUBbDhI38Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
